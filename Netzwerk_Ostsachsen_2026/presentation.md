@@ -1,5 +1,5 @@
 <!--
-author:   Sebastian Zug; Martin Bertau; Ines Aubel; Florian Richter; Jihad Hyadi
+author:   Ines Aubel; Florian Richter; Sebastian Zug; Martin Bertau; Jihad Hyadi
 
 email:    sebastian.zug@informatik.tu-freiberg.de
 
@@ -59,13 +59,16 @@ Eigene Labore für Schülerinnen und Schüler im ländlichen Raum
 
 <div class="flex-child" style="min-width: 250px;">
 
-__Prof. Dr. Sebastian Zug__ \
-Institut für Informatik
-
-__Prof. Dr. Martin Bertau__ \
+__Dr. Ines Aubel__ \
 Institut für Technische Chemie
 
+__Florian Richter__ \
+Projektmitarbeiter MyRemoteMINT
+
 TU Bergakademie Freiberg
+
+<!-- style="font-size: 0.85em;" -->
+Projektleitung: Prof. Dr. Sebastian Zug (Institut für Informatik) und Prof. Dr. Martin Bertau (Institut für Technische Chemie)
 
 ---
 
